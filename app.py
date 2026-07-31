@@ -18,7 +18,7 @@ st.sidebar.title("Navigation")
 st.sidebar.write("Spotify Dashboard")
 
 # Load and clean dataset
-df = pd.read_csv("data/dataset.csv")
+df = pd.read_csv("dataset.csv")
 df = df.drop(columns=["Unnamed: 0"], errors="ignore")
 df = df.dropna()
 df = df.drop_duplicates()
